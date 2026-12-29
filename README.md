@@ -11,9 +11,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Default&size=16&duration=4000&pause=1500&color=FFFFFF&center=true&vCenter=true&width=600&lines=What+is+life+without+whimsy%3F+Aoshima%2C+awayyy%21)](https://git.io/typing-svg)
 
-*UI/UX Game Artist at Mega Cat Studios*
-
-[![BACKYARD BASEBALL](https://img.shields.io/badge/BACKYARD_BASEBALL-E63946?style=for-the-badge)](https://store.steampowered.com/app/3935020/Backyard_Baseball/)
+*UI/UX Game Artist at Mega Cat Studios, on <a href="https://store.steampowered.com/app/3935020/Backyard_Baseball/" style="color: #E63946; text-decoration: none;">Backyard Baseball</a>*
 
 </div>
 

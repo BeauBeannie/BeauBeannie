@@ -10,8 +10,10 @@
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Default&size=16&duration=4000&pause=1500&color=FFFFFF&center=true&vCenter=true&width=600&lines=What+is+life+without+whimsy%3F+Aoshima%2C+awayyy%21)](https://git.io/typing-svg)
+
 *UI/UX Game Artist at Mega Cat Studios, on Backyard Baseball*
-[![STEAM LINK]([https://img.shields.io/badge/INSERT_COIN_TO_CONTINUE-E63946?style=for-the-badge)](https://en.wikipedia.org/wiki/Gold_coin](https://store.steampowered.com/app/3935020/Backyard_Baseball/))
+
+[![STEAM LINK](https://img.shields.io/badge/INSERT_COIN_TO_CONTINUE-E63946?style=for-the-badge)](https://store.steampowered.com/app/3935020/Backyard_Baseball/)
 
 </div>
 
